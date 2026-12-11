@@ -1,0 +1,56 @@
+{
+  "houses": 28,
+  "rows_modelling_table": 610150,
+  "hours_with_data": 610949,
+  "missing_hours": 5131,
+  "dst_duplicates": 71,
+  "weather_missing_share": {
+    "WYJ": {
+      "temperature": 0.0024,
+      "humidity": 0.0021,
+      "pressure": 0.0021
+    },
+    "YVR": {
+      "temperature": 0.0007,
+      "humidity": 0.0009,
+      "pressure": 0.0008
+    }
+  },
+  "features_missing_share": {
+    "lag_24h": 0.0048,
+    "lag_48h": 0.0068,
+    "lag_168h": 0.0138,
+    "mean_24h_at_origin": 0.0034,
+    "same_hour_mean_7d": 0.0,
+    "temperature": 0.0014,
+    "humidity": 0.0015,
+    "pressure": 0.0014,
+    "hour_of_day": 0.0,
+    "day_of_week": 0.0,
+    "month": 0.0,
+    "doy_sin": 0.0,
+    "doy_cos": 0.0,
+    "is_weekend": 0.0,
+    "is_holiday": 0.0,
+    "rental_units": 0.0382,
+    "ev_kwh": 0.0,
+    "heat_electric": 0.0382,
+    "heat_gas": 0.0382,
+    "has_ac": 0.0382,
+    "has_heat_pump": 0.0382,
+    "house_type": 0.0382,
+    "facing": 0.0382,
+    "region": 0.0382
+  },
+  "target_kWh": {
+    "count": 610150.0,
+    "mean": 0.8546,
+    "std": 0.8811,
+    "min": 0.0,
+    "25%": 0.3,
+    "50%": 0.56,
+    "75%": 1.1,
+    "max": 14.48
+  },
+  "schema_problems": []
+}

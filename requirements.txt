@@ -1,0 +1,18 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Gradient boosting baselines (run_models.py skips any that is not installed)
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2
+
+# Tests
+pytest>=8.0
+
+# Tabular foundation model (optional; needs PyTorch and downloads model weights
+# on first use; a GPU is recommended). Uncomment to enable `--models tabpfn`.
+# tabpfn>=2.0

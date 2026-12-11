@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+catboost_info/
+
+# Generated data (recreate with `python read_data.py`)
+data/processed/*
+!data/processed/.gitkeep
+
+# Raw HUE files (~15 MB, CC-BY 4.0) ARE versioned in data/raw/ for reproducibility.
+# Archives and the simulated solar file are not.
+data/raw/*.zip
+data/raw/Solar.*
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
